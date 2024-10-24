@@ -1,4 +1,4 @@
-name: 'Cypress Screenshot & Video Upload to Slack'
+name: 'Cypress Artifacts Upload to Slack'
 branding:
   icon: file
   color: blue
