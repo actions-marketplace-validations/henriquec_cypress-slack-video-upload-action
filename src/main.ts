@@ -53,7 +53,7 @@ async function run(): Promise<void> {
         screenshots.map(async screenshot => {
           core.debug(`Uploading ${screenshot}`)
 
-          await slack.files.upload({
+          await slack.files.uploadV2({
             filename: screenshot,
             file: createReadStream(`${workdir}/${screenshot}`),
             thread_ts: threadID,
@@ -72,7 +72,7 @@ async function run(): Promise<void> {
         videos.map(async video => {
           core.debug(`Uploading ${video}`)
 
-          await slack.files.upload({
+          await slack.files.uploadV2({
             filename: video,
             file: createReadStream(`${workdir}/${video}`),
             thread_ts: threadID,
